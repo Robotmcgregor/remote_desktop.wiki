@@ -13,7 +13,7 @@ To activate your account you need to contact the IT Service Centre
 * You have approximately three days from expiry to change the password without having to call the IT Service Centre.
 
 #<figure><img src="images/sign_out.png"><figcaption>image caption</figcaption></figure>
-[[/images/sign_out.png]]
+[[images/sign_out.png]]
 Figure 1. Sign out of user account image
 ## Reset Password (active)
 
