@@ -3,7 +3,7 @@
 Follow the following four steps to set up your PGB-BAS14 connection and environment
 
 1. Set up your [ADM password](https://github.com/Robotmcgregor/remote_desktop/wiki/Troubleshooting#adm-password)
-2. Linking the Remote Desktop application to the PBG-BAS14 server [Remote Desktop Connection](https://github.com/Robotmcgregor/remote_desktop/wiki/Remote-desktop-access#map-network-drives)
+2. Linking the [Remote Desktop Connection](https://github.com/Robotmcgregor/remote_desktop/wiki/Remote-desktop-access#map-network-drives) application to the PBG-BAS14 server
 3. Map network drives
 4. Set Google Chrome as your default browser
 
