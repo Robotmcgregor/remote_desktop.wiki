@@ -20,7 +20,11 @@ Figure 1. locate the Remote Desktop application from your NTG networked computer
 
 3. Expand the Show options from the General Tab
 4. Enter PGB-BAS14 the the Computer field
-5. Enter your ADM user account in the User name filed after "PROD\" (i.e. PROD\admname)
+5. Enter your ADM user account in the User name filed after "PROD\" (i.e. PROD\admname) (figure2)
+
+![](https://github.com/Robotmcgregor/remote_desktop/blob/main/images/remote_desktop_connection.jpg)
+
+Figure 2. Remote Desktop connection setup.
 
 
 
