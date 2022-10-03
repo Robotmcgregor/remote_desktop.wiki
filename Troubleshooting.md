@@ -11,7 +11,7 @@ To activate your account you need to contact the IT Service Centre
 * Sign in with your standard user account.
 * Your adm account requires additional security and remains active for 30 days.
 * You have approximately three days from expiry to change the password without having to call the IT Service Centre.
-![Sign out of user account image](images/sign_out.png)
+[[images/sign_out.png| alt text]]
 Figure 1. Sign out of user account image
 ## Reset Password (active)
 
