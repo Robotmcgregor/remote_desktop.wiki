@@ -26,6 +26,31 @@ Figure 1. locate the Remote Desktop application from your NTG networked computer
 
 Figure 2. Remote Desktop connection setup.
 
+## Map network drives
+
+1. Open “File Explorer”
+2. Right click “This PC”
+3. Click “Map network drive…”
+4. Map the following drives to the stated Drive and Folder (Table 1), DO NOT click “Browse”, click “Finish”
+
+Table 1. Network drive mapping requirements.
+| Drive | URL - Folder | Access|
+| ----- | --- | ------|
+| U | [\\pgb-bas01\BAS_DATA\Spatial\Working\Rangelands](file://pgb-bas01/BAS_DATA/Spatial/Working/Rangelands)| Read and write |
+| R | [\\pgb-bas01\BAS_DATA\Spatial\LIB_Corporate](file://pgb-bas01/BAS_DATA/Spatial/LIB_Corporate)| Read only |
+| S | [\\pgb-bas01\BAS_DATA\Spatial\LIB_Common](file://pgb-bas01/BAS_DATA/Spatial/LIB_Common)| Read only |
+| Z | [\\pgb-bas01\DENR_Satellite_Imagery$](file://pgb-bas01/DENR_Satellite_Imagery$)| Read and write |
+
+**Note:** any deviation from the table may result in pipeline failures.
+
+## Set Google Chrome as your default web browser
+
+Jupyter notebooks will work but will be less intuitive on Microsoft Internet Explorer:
+1. Open settings
+2. Selects Apps/Default Apps
+3. Under Web browser choose Google Chrome
+**Note:** DO NOT press Reset
+You are now properly set up, if you were unable to complete any of the following steps, contact your business unit manager.
 
 
-
+### You are now properly set up to work on the NTG Remote Desktop (PGB-BAS14).
